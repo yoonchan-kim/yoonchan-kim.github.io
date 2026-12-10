@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yoonchan Kim, an Electrical and Electronic Engineering undergraduate at Yonsei University interested in 3D vision and efficient VLA inference.">
+  <title>Yoonchan Kim</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f8f4;
+      --ink: #1a2723;
+      --muted: #4b5b53;
+      --accent: #205d49;
+      --line: #ccd5ce;
+      --serif: Georgia, "Times New Roman", serif;
+      font-family: system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .container { width: min(100% - 3rem, 56rem); margin-inline: auto; }
+    .site-header { border-bottom: 1px solid var(--line); }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding-block: 1rem; }
+    nav a { color: var(--muted); text-decoration-thickness: 1px; text-underline-offset: .23em; }
+    nav a:hover { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .intro { padding-block: clamp(3.5rem, 9vw, 6.5rem) clamp(3rem, 7vw, 5rem); }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.08; }
+    h1 { font-size: clamp(3rem, 9vw, 6rem); letter-spacing: -.065em; }
+    .affiliation { margin-top: 1.2rem; color: var(--accent); font-weight: 650; }
+    .bio { max-width: 62ch; margin-top: 1rem; font-size: 1.075rem; color: var(--muted); }
+    .section { border-top: 1px solid var(--line); padding-block: 2.5rem 3.5rem; }
+    h2 { margin-bottom: 1.5rem; font-size: clamp(2rem, 4.5vw, 2.8rem); letter-spacing: -.035em; }
+    .entries { list-style: none; padding: 0; margin: 0; }
+    .entry {
+      display: grid;
+      grid-template-columns: 10.5rem minmax(0, 1fr);
+      gap: .25rem 1.5rem;
+      padding-block: 1.3rem;
+    }
+    .entry + .entry { border-top: 1px solid var(--line); }
+    .dates { color: var(--accent); font-size: .875rem; padding-top: .15rem; }
+    h3 { font-size: 1.13rem; line-height: 1.4; }
+    .entry p { color: var(--muted); margin-top: .35rem; }
+    .entry .description { margin-top: .6rem; }
+    @media (max-width: 38rem) {
+      .container { width: calc(100% - 2rem); }
+      .entry { grid-template-columns: 1fr; }
+      .section { padding-bottom: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container" aria-label="Main navigation">
+      <a href="#experience">Research Experience</a>
+      <a href="#education">Education</a>
+    </nav>
+  </header>
+  <main class="container">
+    <header class="intro">
+      <h1>Yoonchan Kim</h1>
+      <p class="affiliation">Electrical and Electronic Engineering · Yonsei University</p>
+      <p class="bio">I am an undergraduate interested in 3D vision and vision-language-action (VLA) models. My recent work explores how to reduce the visual computation needed for robot policies to predict actions.</p>
+    </header>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Research Experience</h2>
+      <ul class="entries">
+        <li class="entry">
+          <p class="dates">Summer 2026</p>
+          <div>
+            <h3>KAIST Computer Vision Lab</h3>
+            <p>Research Intern</p>
+            <p class="description">Explored visual token pruning and KV cache compression for VLA models, with an interest in long-tail scenarios in autonomous driving.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="dates"><time datetime="2026-01">Jan 2026</time> – <time datetime="2026-06">Jun 2026</time></p>
+          <div>
+            <h3>UC Irvine AICPS Lab</h3>
+            <p>Research Experience</p>
+            <p class="description">Contributed to an autonomous mobile robot project using ROS 2, working on localization, mapping, planning, and control.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="dates"><time datetime="2025-06">Jun 2025</time> – <time datetime="2025-09">Sep 2025</time></p>
+          <div>
+            <h3>Seoul National University 3D Vision Lab</h3>
+            <p>Research Intern</p>
+            <p class="description">Worked on camera-based 3D perception, focusing on bird’s-eye-view representations and multi-view geometry.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <ul class="entries">
+        <li class="entry">
+          <div>
+            <h3>Yonsei University</h3>
+            <p>Undergraduate in Electrical and Electronic Engineering</p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="dates"><time datetime="2025-09">Sep 2025</time> – <time datetime="2026-06">Jun 2026</time></p>
+          <div>
+            <h3>University of California, Irvine</h3>
+            <p>Exchange Student · Electrical Engineering and Computer Science coursework</p>
+            <p>Dean’s Honor List</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
